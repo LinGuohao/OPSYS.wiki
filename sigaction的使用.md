@@ -7,5 +7,5 @@ struct sigaction
     int sa_flags;
 };
 ```
-
+![sigaction](image/sigaction.png)
 
